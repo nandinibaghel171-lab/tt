@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Level 2</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    overflow: hidden;
+}
+
+/* Animated Background (slightly different from Level 1) */
+body::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0,255,200,0.15) 1px, transparent 1px);
+    background-size: 70px 70px;
+    animation: moveBg 30s linear infinite;
+}
+
+@keyframes moveBg {
+    from { transform: translate(0,0); }
+    to { transform: translate(-300px,-300px); }
+}
+
+/* Card */
+.container {
+    position: relative;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    text-align: center;
+    width: 90%;
+    max-width: 550px;
+    margin: 100px auto;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Title Glow (slightly different color) */
+h1 {
+    font-size: 34px;
+    color: #00ffcc;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00ffcc; }
+    to { text-shadow: 0 0 25px #00ffcc, 0 0 45px #00ffaa; }
+}
+
+.level {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #ffd700;
+}
+
+.riddle {
+    margin: 35px 0;
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.motivation {
+    font-size: 15px;
+    color: #ccc;
+    font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>💻 Tech Treasure Hunt</h1>
+
+    <div class="level">Level 2 Unlocked 🔓</div>
+
+    <div class="riddle">
+        Not Google, yet answers you'll find,<br>
+        where questions are handled in real time.
+    </div>
+
+    <div class="motivation">
+        You’ve come this far. Trust your instincts and think digital 💡
+    </div>
+
+</div>
+
+</body>
+</html>
